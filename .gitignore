@@ -1,0 +1,10 @@
+# binaries / objects
+*.o
+myshell
+shell
+a.out
+
+# macOS / editors
+.DS_Store
+.vscode/
+.idea/
